@@ -1,5 +1,5 @@
 {
-"last_update": "2026-12-15 04:58:04",
+"last_update": "2026-12-21 17:51:04",
 "source": "ClickHouse (GitHub stars) + awesome-go",
 "metric": "star_count",
 "metric_description": "GitHub star count. Go has no public download count API, so stars serve as the popularity proxy.",
@@ -15,23 +15,23 @@
 ],
 "rows": [
 {
-"star_count": 172597,
+"star_count": 172611,
 "project": "github.com/avelino/awesome-go"
 },
 {
-"star_count": 121378,
+"star_count": 121379,
 "project": "k8s.io/kubernetes"
 },
 {
-"star_count": 94981,
+"star_count": 94982,
 "project": "github.com/gin-gonic/gin"
 },
 {
-"star_count": 77989,
+"star_count": 77991,
 "project": "github.com/junegunn/fzf"
 },
 {
-"star_count": 64938,
+"star_count": 64940,
 "project": "github.com/prometheus/prometheus"
 },
 {
@@ -39,23 +39,23 @@
 "project": "github.com/ethereum/go-ethereum"
 },
 {
-"star_count": 57291,
+"star_count": 57292,
 "project": "github.com/YOUR-USER-OR-ORG-NAME/YOUR-REPO-NAME"
 },
 {
-"star_count": 55434,
+"star_count": 55435,
 "project": "gitea.dev"
 },
 {
-"star_count": 51784,
+"star_count": 51785,
 "project": "github.com/pocketbase/pocketbase"
 },
 {
-"star_count": 51151,
+"star_count": 51152,
 "project": "github.com/wagoodman/dive"
 },
 {
-"star_count": 48811,
+"star_count": 48812,
 "project": "github.com/caddyserver/caddy/v2"
 },
 {
@@ -67,7 +67,7 @@
 "project": "github.com/pingcap/tidb"
 },
 {
-"star_count": 41768,
+"star_count": 41774,
 "project": "github.com/gofiber/fiber/v3"
 },
 {
@@ -75,11 +75,11 @@
 "project": "github.com/milvus-io/milvus"
 },
 {
-"star_count": 38442,
+"star_count": 38443,
 "project": "github.com/moby/moby/v2"
 },
 {
-"star_count": 36605,
+"star_count": 36607,
 "project": "charm.land/bubbletea/v2"
 },
 {
@@ -95,7 +95,7 @@
 "project": "go.etcd.io/etcd/v3"
 },
 {
-"star_count": 33057,
+"star_count": 33058,
 "project": "github.com/schollz/croc/v11"
 },
 {
@@ -111,7 +111,7 @@
 "project": "github.com/ollama/ollama"
 },
 {
-"star_count": 31234,
+"star_count": 31235,
 "project": "github.com/restic/restic"
 },
 {
@@ -123,7 +123,7 @@
 "project": "github.com/traefik/traefik/v3"
 },
 {
-"star_count": 29766,
+"star_count": 29767,
 "project": "fyne.io/fyne/v2"
 },
 {
@@ -143,7 +143,7 @@
 "project": "github.com/tsenart/vegeta/v12"
 },
 {
-"star_count": 25747,
+"star_count": 25748,
 "project": "github.com/mudler/LocalAI"
 },
 {
@@ -159,7 +159,7 @@
 "project": "go.uber.org/zap"
 },
 {
-"star_count": 24302,
+"star_count": 24303,
 "project": "github.com/abiosoft/colima"
 },
 {
@@ -195,11 +195,11 @@
 "project": "github.com/inancgumus/learngo"
 },
 {
-"star_count": 21261,
+"star_count": 21262,
 "project": "github.com/urfave/cli/v3"
 },
 {
-"star_count": 20461,
+"star_count": 20464,
 "project": "filippo.io/age"
 },
 {
@@ -251,7 +251,7 @@
 "project": "github.com/bcicen/ctop"
 },
 {
-"star_count": 17349,
+"star_count": 17350,
 "project": "charm.land/vhs/v2"
 },
 {
@@ -259,7 +259,7 @@
 "project": "github.com/go-kratos/kratos/v3"
 },
 {
-"star_count": 16983,
+"star_count": 16984,
 "project": "github.com/k3s-io/k3s"
 },
 {
@@ -275,7 +275,7 @@
 "project": "github.com/rqlite/rqlite/v10"
 },
 {
-"star_count": 16122,
+"star_count": 16124,
 "project": "go.k6.io/k6/v2"
 },
 {
@@ -291,7 +291,7 @@
 "project": "gofr.dev"
 },
 {
-"star_count": 15900,
+"star_count": 15901,
 "project": "github.com/lima-vm/lima/v2"
 },
 {
@@ -307,11 +307,11 @@
 "project": "github.com/tinygo-org/tinygo"
 },
 {
-"star_count": 15505,
+"star_count": 15506,
 "project": "github.com/VictoriaMetrics/VictoriaMetrics"
 },
 {
-"star_count": 15329,
+"star_count": 15330,
 "project": "github.com/goreleaser/goreleaser/v2"
 },
 {
@@ -347,7 +347,7 @@
 "project": "github.com/panjf2000/ants/v2"
 },
 {
-"star_count": 14099,
+"star_count": 14100,
 "project": "go.keploy.io/server/v3"
 },
 {
@@ -359,7 +359,7 @@
 "project": "github.com/hajimehoshi/ebiten/v2"
 },
 {
-"star_count": 13385,
+"star_count": 13386,
 "project": "github.com/gogf/gf/v2"
 },
 {
@@ -379,7 +379,7 @@
 "project": "github.com/revel/revel"
 },
 {
-"star_count": 12667,
+"star_count": 12668,
 "project": "github.com/juicedata/juicefs"
 },
 {
@@ -559,7 +559,7 @@
 "project": "github.com/appleboy/gorush"
 },
 {
-"star_count": 9021,
+"star_count": 9022,
 "project": "github.com/miekg/dns"
 },
 {
@@ -599,7 +599,7 @@
 "project": "github.com/Workiva/go-datastructures"
 },
 {
-"star_count": 8457,
+"star_count": 8458,
 "project": "mvdan.cc/sh/v3"
 },
 {
@@ -655,7 +655,7 @@
 "project": "github.com/axllent/mailpit"
 },
 {
-"star_count": 7664,
+"star_count": 7665,
 "project": "github.com/anchore/syft"
 },
 {
@@ -803,7 +803,7 @@
 "project": "github.com/go-co-op/gocron/v2"
 },
 {
-"star_count": 6557,
+"star_count": 6558,
 "project": "github.com/dop251/goja"
 },
 {
@@ -819,7 +819,7 @@
 "project": "github.com/mark3labs/mcp-go"
 },
 {
-"star_count": 6404,
+"star_count": 6405,
 "project": "github.com/tendermint/tendermint"
 },
 {
@@ -887,7 +887,7 @@
 "project": "github.com/achannarasappa/ticker/v5"
 },
 {
-"star_count": 5940,
+"star_count": 5941,
 "project": "github.com/go-acme/lego/v5"
 },
 {
@@ -895,7 +895,7 @@
 "project": "github.com/authzed/spicedb"
 },
 {
-"star_count": 5910,
+"star_count": 5911,
 "project": "charm.land/huh/v2"
 },
 {
@@ -959,7 +959,7 @@
 "project": "github.com/nsf/termbox-go"
 },
 {
-"star_count": 5401,
+"star_count": 5402,
 "project": "github.com/fleetdm/fleet/v4"
 },
 {
@@ -968,7 +968,7 @@
 },
 {
 "star_count": 5369,
-"project": "github.com/stefanprodan/podinfo"
+"project": "github.com/stefanprodan/podinfo/v7"
 },
 {
 "star_count": 5343,
@@ -1119,7 +1119,7 @@
 "project": "github.com/ktr0731/evans"
 },
 {
-"star_count": 4481,
+"star_count": 4482,
 "project": "github.com/cloudwego/netpoll"
 },
 {
@@ -1145,6 +1145,10 @@
 {
 "star_count": 4355,
 "project": "github.com/xjasonlyu/tun2socks/v2"
+},
+{
+"star_count": 4350,
+"project": "github.com/riverqueue/river"
 },
 {
 "star_count": 4329,
@@ -1183,7 +1187,7 @@
 "project": "github.com/emitter-io/emitter"
 },
 {
-"star_count": 4157,
+"star_count": 4158,
 "project": "github.com/osrg/gobgp/v4"
 },
 {
@@ -1347,7 +1351,7 @@
 "project": "github.com/arl/statsviz"
 },
 {
-"star_count": 3421,
+"star_count": 3422,
 "project": "github.com/aws/aws-sdk-go-v2"
 },
 {
@@ -1455,7 +1459,7 @@
 "project": "github.com/samber/mo"
 },
 {
-"star_count": 3001,
+"star_count": 3002,
 "project": "github.com/ebitengine/purego"
 },
 {
@@ -1559,7 +1563,7 @@
 "project": "github.com/pressly/sup"
 },
 {
-"star_count": 2759,
+"star_count": 2760,
 "project": "github.com/RoaringBitmap/roaring/v2"
 },
 {
@@ -1699,7 +1703,7 @@
 "project": "github.com/levigross/grequests/v2"
 },
 {
-"star_count": 2412,
+"star_count": 2413,
 "project": "github.com/alibaba/open-code-review"
 },
 {
@@ -2384,11 +2388,11 @@
 },
 {
 "star_count": 1349,
-"project": "github.com/llir/llvm"
+"project": "github.com/ebitengine/oto/v3"
 },
 {
 "star_count": 1349,
-"project": "github.com/ebitengine/oto/v3"
+"project": "github.com/llir/llvm"
 },
 {
 "star_count": 1346,
@@ -2688,11 +2692,11 @@
 },
 {
 "star_count": 1043,
-"project": "github.com/gojek/heimdall/v8"
+"project": "trpc.group/trpc-go/trpc-go"
 },
 {
 "star_count": 1043,
-"project": "trpc.group/trpc-go/trpc-go"
+"project": "github.com/gojek/heimdall/v8"
 },
 {
 "star_count": 1040,
@@ -2784,11 +2788,11 @@
 },
 {
 "star_count": 974,
-"project": "github.com/mingrammer/commonregex"
+"project": "goyave.dev/goyave/v5"
 },
 {
 "star_count": 974,
-"project": "goyave.dev/goyave/v5"
+"project": "github.com/mingrammer/commonregex"
 },
 {
 "star_count": 973,
@@ -3075,7 +3079,7 @@
 "project": "github.com/jellydator/ttlcache/v3"
 },
 {
-"star_count": 784,
+"star_count": 785,
 "project": "github.com/Lifailon/lazyjournal"
 },
 {
@@ -3120,11 +3124,11 @@
 },
 {
 "star_count": 753,
-"project": "github.com/consbio/mbtileserver"
+"project": "github.com/contentsquare/chproxy"
 },
 {
 "star_count": 753,
-"project": "github.com/contentsquare/chproxy"
+"project": "github.com/consbio/mbtileserver"
 },
 {
 "star_count": 749,
@@ -3140,11 +3144,11 @@
 },
 {
 "star_count": 738,
-"project": "kool-dev/kool"
+"project": "github.com/jcuga/golongpoll"
 },
 {
 "star_count": 738,
-"project": "github.com/jcuga/golongpoll"
+"project": "kool-dev/kool"
 },
 {
 "star_count": 737,
@@ -3272,11 +3276,11 @@
 },
 {
 "star_count": 679,
-"project": "github.com/formancehq/ledger/v3"
+"project": "github.com/clbanning/mxj/v2"
 },
 {
 "star_count": 679,
-"project": "github.com/clbanning/mxj/v2"
+"project": "github.com/formancehq/ledger/v3"
 },
 {
 "star_count": 668,
@@ -3376,11 +3380,11 @@
 },
 {
 "star_count": 614,
-"project": "github.com/gookit/config/v2"
+"project": "github.com/asticode/go-astits"
 },
 {
 "star_count": 614,
-"project": "github.com/asticode/go-astits"
+"project": "github.com/gookit/config/v2"
 },
 {
 "star_count": 608,
@@ -3580,11 +3584,11 @@
 },
 {
 "star_count": 518,
-"project": "github.com/heetch/confita"
+"project": "github.com/go-ozzo/ozzo-routing/v2"
 },
 {
 "star_count": 518,
-"project": "github.com/go-ozzo/ozzo-routing/v2"
+"project": "github.com/heetch/confita"
 },
 {
 "star_count": 517,
@@ -3767,6 +3771,10 @@
 "project": "github.com/nikolaydubina/calendarheatmap"
 },
 {
+"star_count": 453,
+"project": "github.com/emmansun/gmsm"
+},
+{
 "star_count": 452,
 "project": "github.com/theckman/yacspin"
 },
@@ -3860,11 +3868,11 @@
 },
 {
 "star_count": 421,
-"project": "github.com/cstockton/go-conv"
+"project": "github.com/DylanMeeus/GoAudio"
 },
 {
 "star_count": 421,
-"project": "github.com/DylanMeeus/GoAudio"
+"project": "github.com/cstockton/go-conv"
 },
 {
 "star_count": 420,
@@ -3923,16 +3931,20 @@
 "project": "github.com/pascaldekloe/jwt"
 },
 {
+"star_count": 401,
+"project": "github.com/xuemian168/domain-scanner"
+},
+{
 "star_count": 400,
 "project": "trpc.group/trpc-go/trpc-agent-go"
 },
 {
-"star_count": 399,
-"project": "github.com/dromara/carbon/v2"
+"star_count": 400,
+"project": "github.com/hillu/go-yara/v4"
 },
 {
 "star_count": 399,
-"project": "github.com/hillu/go-yara/v4"
+"project": "github.com/dromara/carbon/v2"
 },
 {
 "star_count": 397,
@@ -4072,11 +4084,11 @@
 },
 {
 "star_count": 362,
-"project": "github.com/perimeterx/marshmallow"
+"project": "github.com/gopxl/pixel/v2"
 },
 {
 "star_count": 362,
-"project": "github.com/gopxl/pixel/v2"
+"project": "github.com/perimeterx/marshmallow"
 },
 {
 "star_count": 361,
@@ -4383,12 +4395,12 @@
 "project": "vitess.io/vitess"
 },
 {
-"star_count": 283,
-"project": "github.com/tochemey/goakt/v4"
+"star_count": 284,
+"project": "github.com/thedevsaddam/renderer/v2"
 },
 {
 "star_count": 283,
-"project": "github.com/thedevsaddam/renderer/v2"
+"project": "github.com/tochemey/goakt/v4"
 },
 {
 "star_count": 282,
@@ -4420,11 +4432,11 @@
 },
 {
 "star_count": 278,
-"project": "github.com/reugn/wifiqr"
+"project": "github.com/timandy/routine"
 },
 {
 "star_count": 278,
-"project": "github.com/timandy/routine"
+"project": "github.com/reugn/wifiqr"
 },
 {
 "star_count": 274,
@@ -4676,11 +4688,11 @@
 },
 {
 "star_count": 220,
-"project": "github.com/elithrar/simple-scrypt"
+"project": "github.com/yassinebenaid/godump"
 },
 {
 "star_count": 220,
-"project": "github.com/yassinebenaid/godump"
+"project": "github.com/elithrar/simple-scrypt"
 },
 {
 "star_count": 218,
@@ -4688,11 +4700,11 @@
 },
 {
 "star_count": 218,
-"project": "github.com/dnnrly/abbreviate"
+"project": "github.com/monoculum/formam/v3"
 },
 {
 "star_count": 218,
-"project": "github.com/monoculum/formam/v3"
+"project": "github.com/dnnrly/abbreviate"
 },
 {
 "star_count": 216,
@@ -4744,11 +4756,11 @@
 },
 {
 "star_count": 206,
-"project": "github.com/edwingeng/deque"
+"project": "github.com/chenmingyong0423/go-mongox/v2"
 },
 {
 "star_count": 206,
-"project": "github.com/chenmingyong0423/go-mongox/v2"
+"project": "github.com/edwingeng/deque"
 },
 {
 "star_count": 205,
@@ -4776,11 +4788,11 @@
 },
 {
 "star_count": 201,
-"project": "github.com/hidevopsio/hiboot"
+"project": "github.com/agnivade/wasmbrowsertest"
 },
 {
 "star_count": 201,
-"project": "github.com/agnivade/wasmbrowsertest"
+"project": "github.com/hidevopsio/hiboot"
 },
 {
 "star_count": 199,
@@ -4796,7 +4808,7 @@
 },
 {
 "star_count": 199,
-"project": "github.com/wendigo/go-bind-plugin"
+"project": "github.com/wI2L/jettison"
 },
 {
 "star_count": 199,
@@ -4804,7 +4816,7 @@
 },
 {
 "star_count": 199,
-"project": "github.com/wI2L/jettison"
+"project": "github.com/wendigo/go-bind-plugin"
 },
 {
 "star_count": 198,
@@ -4820,11 +4832,11 @@
 },
 {
 "star_count": 196,
-"project": "github.com/AfterShip/clickhouse-sql-parser"
+"project": "github.com/hedhyw/rex"
 },
 {
 "star_count": 196,
-"project": "github.com/hedhyw/rex"
+"project": "github.com/AfterShip/clickhouse-sql-parser"
 },
 {
 "star_count": 194,
@@ -4908,7 +4920,7 @@
 },
 {
 "star_count": 178,
-"project": "github.com/ydb-platform/ydb-go-sdk/v3"
+"project": "github.com/gabstv/go-bsdiff"
 },
 {
 "star_count": 178,
@@ -4916,7 +4928,7 @@
 },
 {
 "star_count": 178,
-"project": "github.com/gabstv/go-bsdiff"
+"project": "github.com/ydb-platform/ydb-go-sdk/v3"
 },
 {
 "star_count": 177,
@@ -4944,11 +4956,11 @@
 },
 {
 "star_count": 176,
-"project": "github.com/rhnvrm/simples3"
+"project": "github.com/golobby/orm"
 },
 {
 "star_count": 176,
-"project": "github.com/golobby/orm"
+"project": "github.com/rhnvrm/simples3"
 },
 {
 "star_count": 176,
@@ -4976,11 +4988,11 @@
 },
 {
 "star_count": 173,
-"project": "github.com/neilotoole/errgroup"
+"project": "github.com/andygrunwald/go-trending"
 },
 {
 "star_count": 173,
-"project": "github.com/andygrunwald/go-trending"
+"project": "github.com/neilotoole/errgroup"
 },
 {
 "star_count": 172,
@@ -5172,11 +5184,11 @@
 },
 {
 "star_count": 150,
-"project": "github.com/DylanMeeus/hasgo"
+"project": "github.com/fabiocicerchia/go-proxy-cache"
 },
 {
 "star_count": 150,
-"project": "github.com/fabiocicerchia/go-proxy-cache"
+"project": "github.com/DylanMeeus/hasgo"
 },
 {
 "star_count": 149,
@@ -5316,7 +5328,11 @@
 },
 {
 "star_count": 137,
-"project": "github.com/mantil-io/mantil"
+"project": "github.com/mr-linch/go-tg"
+},
+{
+"star_count": 137,
+"project": "github.com/SimonWaldherr/golang-benchmarks"
 },
 {
 "star_count": 137,
@@ -5324,11 +5340,7 @@
 },
 {
 "star_count": 137,
-"project": "github.com/mr-linch/go-tg"
-},
-{
-"star_count": 137,
-"project": "github.com/SimonWaldherr/golang-benchmarks"
+"project": "github.com/mantil-io/mantil"
 },
 {
 "star_count": 137,
@@ -5416,11 +5428,11 @@
 },
 {
 "star_count": 126,
-"project": "github.com/doytowin/goooqo"
+"project": "github.com/erni27/imcache"
 },
 {
 "star_count": 126,
-"project": "github.com/erni27/imcache"
+"project": "github.com/doytowin/goooqo"
 },
 {
 "star_count": 125,
@@ -5436,11 +5448,11 @@
 },
 {
 "star_count": 124,
-"project": "github.com/reeflective/readline"
+"project": "github.com/kamilsk/breaker"
 },
 {
 "star_count": 124,
-"project": "github.com/kamilsk/breaker"
+"project": "github.com/reeflective/readline"
 },
 {
 "star_count": 123,
@@ -5492,7 +5504,7 @@
 },
 {
 "star_count": 118,
-"project": "github.com/2ykwang/mac-cleanup-go"
+"project": "github.com/elC0mpa/aws-doctor"
 },
 {
 "star_count": 118,
@@ -5500,7 +5512,7 @@
 },
 {
 "star_count": 118,
-"project": "github.com/elC0mpa/aws-doctor"
+"project": "github.com/2ykwang/mac-cleanup-go"
 },
 {
 "star_count": 117,
@@ -5524,11 +5536,11 @@
 },
 {
 "star_count": 116,
-"project": "github.com/beatlabs/patron"
+"project": "github.com/osamingo/checkdigit"
 },
 {
 "star_count": 116,
-"project": "github.com/osamingo/checkdigit"
+"project": "github.com/beatlabs/patron"
 },
 {
 "star_count": 115,
@@ -5596,11 +5608,11 @@
 },
 {
 "star_count": 111,
-"project": "github.com/e154/smart-home"
+"project": "github.com/xhit/go-str2duration/v2"
 },
 {
 "star_count": 111,
-"project": "github.com/xhit/go-str2duration/v2"
+"project": "github.com/e154/smart-home"
 },
 {
 "star_count": 110,
@@ -5616,7 +5628,7 @@
 },
 {
 "star_count": 110,
-"project": "github.com/enterpilot/gomodel"
+"project": "github.com/antham/envh"
 },
 {
 "star_count": 110,
@@ -5624,7 +5636,7 @@
 },
 {
 "star_count": 110,
-"project": "github.com/antham/envh"
+"project": "github.com/enterpilot/gomodel"
 },
 {
 "star_count": 109,
@@ -5652,11 +5664,11 @@
 },
 {
 "star_count": 108,
-"project": "github.com/sherifabdlnaby/configuro"
+"project": "github.com/edwingeng/doublejump"
 },
 {
 "star_count": 108,
-"project": "github.com/edwingeng/doublejump"
+"project": "github.com/sherifabdlnaby/configuro"
 },
 {
 "star_count": 108,
@@ -5688,11 +5700,11 @@
 },
 {
 "star_count": 105,
-"project": "github.com/grijul/otpgen"
+"project": "github.com/pioz/faker"
 },
 {
 "star_count": 105,
-"project": "github.com/pioz/faker"
+"project": "github.com/grijul/otpgen"
 },
 {
 "star_count": 104,
@@ -5704,7 +5716,7 @@
 },
 {
 "star_count": 104,
-"project": "github.com/tannerryan/ring"
+"project": "github.com/goxjs/glfw"
 },
 {
 "star_count": 104,
@@ -5712,7 +5724,7 @@
 },
 {
 "star_count": 104,
-"project": "github.com/goxjs/glfw"
+"project": "github.com/tannerryan/ring"
 },
 {
 "star_count": 103,
@@ -5732,7 +5744,7 @@
 },
 {
 "star_count": 101,
-"project": "github.com/muyo/sno"
+"project": "github.com/jameycribbs/hare"
 },
 {
 "star_count": 101,
@@ -5744,11 +5756,11 @@
 },
 {
 "star_count": 101,
-"project": "github.com/jameycribbs/hare"
+"project": "github.com/aaronjan/hunch"
 },
 {
 "star_count": 101,
-"project": "github.com/aaronjan/hunch"
+"project": "github.com/muyo/sno"
 },
 {
 "star_count": 100,
@@ -5780,19 +5792,19 @@
 },
 {
 "star_count": 97,
-"project": "github.com/joeig/go-powerdns/v3"
-},
-{
-"star_count": 97,
 "project": "github.com/agext/levenshtein"
 },
 {
 "star_count": 97,
-"project": "github.com/goptics/varmq"
+"project": "github.com/joeig/go-powerdns/v3"
 },
 {
 "star_count": 97,
 "project": "github.com/romshark/jscan/v2"
+},
+{
+"star_count": 97,
+"project": "github.com/goptics/varmq"
 },
 {
 "star_count": 96,
@@ -5848,11 +5860,11 @@
 },
 {
 "star_count": 94,
-"project": "github.com/dotchain/dot"
+"project": "github.com/blevesearch/segment"
 },
 {
 "star_count": 94,
-"project": "github.com/blevesearch/segment"
+"project": "github.com/dotchain/dot"
 },
 {
 "star_count": 93,
@@ -5928,7 +5940,7 @@
 },
 {
 "star_count": 90,
-"project": "github.com/anatol/luks.go"
+"project": "github.com/reugn/equalizer"
 },
 {
 "star_count": 90,
@@ -5936,7 +5948,7 @@
 },
 {
 "star_count": 90,
-"project": "github.com/reugn/equalizer"
+"project": "github.com/anatol/luks.go"
 },
 {
 "star_count": 89,
@@ -5952,6 +5964,14 @@
 },
 {
 "star_count": 88,
+"project": "github.com/Fontinalis/fonet"
+},
+{
+"star_count": 88,
+"project": "github.com/BrianLeishman/go-imap"
+},
+{
+"star_count": 88,
 "project": "github.com/timsolov/rest-query-parser"
 },
 {
@@ -5963,12 +5983,8 @@
 "project": "github.com/VividCortex/pm"
 },
 {
-"star_count": 88,
-"project": "github.com/BrianLeishman/go-imap"
-},
-{
-"star_count": 88,
-"project": "github.com/Fontinalis/fonet"
+"star_count": 87,
+"project": "github.com/tarmac-project/tarmac"
 },
 {
 "star_count": 87,
@@ -5977,10 +5993,6 @@
 {
 "star_count": 87,
 "project": "github.com/napsy/go-css"
-},
-{
-"star_count": 87,
-"project": "github.com/tarmac-project/tarmac"
 },
 {
 "star_count": 87,
@@ -6012,11 +6024,11 @@
 },
 {
 "star_count": 86,
-"project": "github.com/philips-labs/spiffe-vault"
+"project": "github.com/TheCreeper/go-notify"
 },
 {
 "star_count": 86,
-"project": "github.com/TheCreeper/go-notify"
+"project": "github.com/philips-labs/spiffe-vault"
 },
 {
 "star_count": 85,
@@ -6052,11 +6064,11 @@
 },
 {
 "star_count": 83,
-"project": "github.com/hbagdi/go-unsplash"
+"project": "github.com/solher/arangolite/v2"
 },
 {
 "star_count": 83,
-"project": "github.com/solher/arangolite/v2"
+"project": "github.com/hbagdi/go-unsplash"
 },
 {
 "star_count": 82,
@@ -6076,19 +6088,19 @@
 },
 {
 "star_count": 82,
-"project": "github.com/zekroTJA/timedmap/v2"
-},
-{
-"star_count": 82,
 "project": "github.com/NdoleStudio/go-otelroundtripper"
 },
 {
-"star_count": 81,
-"project": "github.com/arch-go/arch-go/v2"
+"star_count": 82,
+"project": "github.com/zekroTJA/timedmap/v2"
 },
 {
 "star_count": 81,
 "project": "github.com/alexeyco/binder"
+},
+{
+"star_count": 81,
+"project": "github.com/arch-go/arch-go/v2"
 },
 {
 "star_count": 80,
@@ -6124,6 +6136,10 @@
 },
 {
 "star_count": 79,
+"project": "github.com/dagucloud/dagu/v2"
+},
+{
+"star_count": 79,
 "project": "github.com/pebbe/textcat"
 },
 {
@@ -6132,15 +6148,11 @@
 },
 {
 "star_count": 79,
-"project": "github.com/dixonwille/wlog/v3"
-},
-{
-"star_count": 79,
 "project": "github.com/alegrey91/fwdctl"
 },
 {
-"star_count": 78,
-"project": "github.com/dagucloud/dagu/v2"
+"star_count": 79,
+"project": "github.com/dixonwille/wlog/v3"
 },
 {
 "star_count": 78,
@@ -6160,11 +6172,11 @@
 },
 {
 "star_count": 78,
-"project": "github.com/mehdipourfar/webp-server"
+"project": "github.com/codemodus/chain/v2"
 },
 {
 "star_count": 78,
-"project": "github.com/codemodus/chain/v2"
+"project": "github.com/mehdipourfar/webp-server"
 },
 {
 "star_count": 77,
@@ -6184,7 +6196,7 @@
 },
 {
 "star_count": 77,
-"project": "github.com/nikolaydubina/jsonl-graph"
+"project": "github.com/Azure/go-workflow"
 },
 {
 "star_count": 77,
@@ -6192,7 +6204,7 @@
 },
 {
 "star_count": 77,
-"project": "github.com/Azure/go-workflow"
+"project": "github.com/nikolaydubina/jsonl-graph"
 },
 {
 "star_count": 76,
@@ -6208,11 +6220,11 @@
 },
 {
 "star_count": 74,
-"project": "mccoy.space/g/validate"
+"project": "github.com/emvi/hide"
 },
 {
 "star_count": 74,
-"project": "github.com/emvi/hide"
+"project": "mccoy.space/g/validate"
 },
 {
 "star_count": 74,
@@ -6256,11 +6268,11 @@
 },
 {
 "star_count": 72,
-"project": "github.com/antham/strumt/v2"
+"project": "github.com/nikogura/gomason/v2"
 },
 {
 "star_count": 72,
-"project": "github.com/nikogura/gomason/v2"
+"project": "github.com/antham/strumt/v2"
 },
 {
 "star_count": 72,
@@ -6268,11 +6280,11 @@
 },
 {
 "star_count": 72,
-"project": "github.com/jizhuozhi/go-future"
+"project": "github.com/gogpu/ui"
 },
 {
 "star_count": 72,
-"project": "github.com/gogpu/ui"
+"project": "github.com/jizhuozhi/go-future"
 },
 {
 "star_count": 71,
@@ -6336,11 +6348,11 @@
 },
 {
 "star_count": 68,
-"project": "github.com/DavidGamba/go-getoptions"
+"project": "github.com/go-sql-driver/mysql"
 },
 {
 "star_count": 68,
-"project": "github.com/go-sql-driver/mysql"
+"project": "github.com/DavidGamba/go-getoptions"
 },
 {
 "star_count": 68,
@@ -6360,11 +6372,11 @@
 },
 {
 "star_count": 67,
-"project": "github.com/sanketplus/go-mysql-lock"
+"project": "github.com/openrundev/openrun"
 },
 {
 "star_count": 67,
-"project": "github.com/openrundev/openrun"
+"project": "github.com/sanketplus/go-mysql-lock"
 },
 {
 "star_count": 66,
@@ -6376,7 +6388,7 @@
 },
 {
 "star_count": 66,
-"project": "github.com/wroge/scan"
+"project": "github.com/x-mod/routine"
 },
 {
 "star_count": 66,
@@ -6384,23 +6396,23 @@
 },
 {
 "star_count": 66,
-"project": "github.com/x-mod/routine"
-},
-{
-"star_count": 66,
-"project": "github.com/icza/minquery"
+"project": "github.com/wroge/scan"
 },
 {
 "star_count": 66,
 "project": "github.com/milosgajdos/go-estimate"
 },
 {
-"star_count": 65,
-"project": "github.com/Sriram-PR/doc-scraper/v2"
+"star_count": 66,
+"project": "github.com/icza/minquery"
 },
 {
 "star_count": 65,
 "project": "github.com/GuilhermeCaruso/bellt"
+},
+{
+"star_count": 65,
+"project": "github.com/Sriram-PR/doc-scraper/v2"
 },
 {
 "star_count": 65,
@@ -6576,11 +6588,11 @@
 },
 {
 "star_count": 57,
-"project": "github.com/cheng-zhongliang/event"
+"project": "github.com/pilosa/go-pilosa"
 },
 {
 "star_count": 57,
-"project": "github.com/0xcafed00d/joystick"
+"project": "github.com/cheng-zhongliang/event"
 },
 {
 "star_count": 57,
@@ -6588,19 +6600,15 @@
 },
 {
 "star_count": 57,
-"project": "github.com/mehanizm/iuliia-go"
-},
-{
-"star_count": 57,
 "project": "github.com/psampaz/slice"
 },
 {
 "star_count": 57,
-"project": "github.com/pilosa/go-pilosa"
+"project": "github.com/0xcafed00d/joystick"
 },
 {
-"star_count": 56,
-"project": "github.com/ybbus/httpretry"
+"star_count": 57,
+"project": "github.com/mehanizm/iuliia-go"
 },
 {
 "star_count": 56,
@@ -6608,11 +6616,15 @@
 },
 {
 "star_count": 56,
-"project": "github.com/Goldziher/go-utils"
+"project": "github.com/ybbus/httpretry"
 },
 {
 "star_count": 56,
 "project": "github.com/wzshiming/ctc"
+},
+{
+"star_count": 56,
+"project": "github.com/Goldziher/go-utils"
 },
 {
 "star_count": 55,
@@ -6660,11 +6672,11 @@
 },
 {
 "star_count": 54,
-"project": "github.com/oaswrap/spec"
+"project": "github.com/reedom/convergen/v8"
 },
 {
 "star_count": 54,
-"project": "github.com/reedom/convergen/v8"
+"project": "github.com/oaswrap/spec"
 },
 {
 "star_count": 53,
@@ -6672,11 +6684,11 @@
 },
 {
 "star_count": 53,
-"project": "github.com/shockerli/cvt"
+"project": "github.com/go-oas/docs"
 },
 {
 "star_count": 53,
-"project": "github.com/go-oas/docs"
+"project": "github.com/shockerli/cvt"
 },
 {
 "star_count": 53,
@@ -6716,11 +6728,11 @@
 },
 {
 "star_count": 53,
-"project": "github.com/ahmedakef/gotutor"
+"project": "github.com/nwillc/genfuncs"
 },
 {
 "star_count": 53,
-"project": "github.com/nwillc/genfuncs"
+"project": "github.com/ahmedakef/gotutor"
 },
 {
 "star_count": 52,
@@ -6784,7 +6796,7 @@
 },
 {
 "star_count": 51,
-"project": "github.com/appleboy/drone-jenkins"
+"project": "github.com/sakirsensoy/genv"
 },
 {
 "star_count": 51,
@@ -6792,19 +6804,19 @@
 },
 {
 "star_count": 51,
-"project": "github.com/sakirsensoy/genv"
-},
-{
-"star_count": 51,
 "project": "github.com/dgruber/drmaa"
 },
 {
-"star_count": 50,
-"project": "github.com/the4thamigo-uk/conflate"
+"star_count": 51,
+"project": "github.com/appleboy/drone-jenkins"
 },
 {
 "star_count": 50,
 "project": "github.com/srfrog/dict"
+},
+{
+"star_count": 50,
+"project": "github.com/the4thamigo-uk/conflate"
 },
 {
 "star_count": 50,
@@ -6824,6 +6836,22 @@
 },
 {
 "star_count": 50,
+"project": "github.com/rookie-ninja/rk-gin/v2"
+},
+{
+"star_count": 50,
+"project": "github.com/leaanthony/slicer"
+},
+{
+"star_count": 50,
+"project": "github.com/krotik/ecal"
+},
+{
+"star_count": 50,
+"project": "github.com/avito-tech/normalize"
+},
+{
+"star_count": 50,
 "project": "github.com/wlbr/feiertage"
 },
 {
@@ -6833,22 +6861,6 @@
 {
 "star_count": 50,
 "project": "github.com/cyucelen/marker"
-},
-{
-"star_count": 50,
-"project": "github.com/avito-tech/normalize"
-},
-{
-"star_count": 50,
-"project": "github.com/rookie-ninja/rk-gin/v2"
-},
-{
-"star_count": 50,
-"project": "github.com/krotik/ecal"
-},
-{
-"star_count": 50,
-"project": "github.com/leaanthony/slicer"
 },
 {
 "star_count": 49,
@@ -6864,6 +6876,22 @@
 },
 {
 "star_count": 49,
+"project": "github.com/jfilipczyk/gomatch"
+},
+{
+"star_count": 49,
+"project": "github.com/didi/gendry"
+},
+{
+"star_count": 49,
+"project": "github.com/Konstantin8105/f4go"
+},
+{
+"star_count": 49,
+"project": "github.com/artyom/autoflags"
+},
+{
+"star_count": 49,
 "project": "github.com/mna/gocostmodel"
 },
 {
@@ -6875,28 +6903,12 @@
 "project": "github.com/nullne/evaluator"
 },
 {
-"star_count": 49,
-"project": "github.com/artyom/autoflags"
-},
-{
-"star_count": 49,
-"project": "github.com/Konstantin8105/f4go"
-},
-{
-"star_count": 49,
-"project": "github.com/didi/gendry"
-},
-{
-"star_count": 49,
-"project": "github.com/jfilipczyk/gomatch"
-},
-{
 "star_count": 48,
 "project": "github.com/Fs02/wire"
 },
 {
 "star_count": 48,
-"project": "github.com/1set/gut"
+"project": "github.com/goradd/maps"
 },
 {
 "star_count": 48,
@@ -6904,7 +6916,7 @@
 },
 {
 "star_count": 48,
-"project": "github.com/goradd/maps"
+"project": "github.com/1set/gut"
 },
 {
 "star_count": 47,
@@ -6920,11 +6932,11 @@
 },
 {
 "star_count": 47,
-"project": "github.com/alexsergivan/transliterator"
+"project": "github.com/jfrog/froggit-go"
 },
 {
 "star_count": 47,
-"project": "github.com/jfrog/froggit-go"
+"project": "github.com/alexsergivan/transliterator"
 },
 {
 "star_count": 46,
@@ -6940,19 +6952,19 @@
 },
 {
 "star_count": 46,
-"project": "github.com/gammazero/radixtree"
-},
-{
-"star_count": 46,
 "project": "github.com/e-XpertSolutions/go-cluster/v2"
 },
 {
-"star_count": 45,
-"project": "github.com/jxskiss/mcli"
+"star_count": 46,
+"project": "github.com/gammazero/radixtree"
 },
 {
 "star_count": 45,
 "project": "github.com/ufoscout/go-up"
+},
+{
+"star_count": 45,
+"project": "github.com/jxskiss/mcli"
 },
 {
 "star_count": 45,
@@ -7004,11 +7016,7 @@
 },
 {
 "star_count": 43,
-"project": "github.com/netresearch/ofelia"
-},
-{
-"star_count": 43,
-"project": "github.com/chrismatix/grog"
+"project": "github.com/adlio/schema"
 },
 {
 "star_count": 43,
@@ -7020,11 +7028,15 @@
 },
 {
 "star_count": 43,
-"project": "github.com/adlio/schema"
+"project": "github.com/ansd/lastpass-go"
 },
 {
 "star_count": 43,
-"project": "github.com/ansd/lastpass-go"
+"project": "github.com/netresearch/ofelia"
+},
+{
+"star_count": 43,
+"project": "github.com/chrismatix/grog"
 },
 {
 "star_count": 42,
@@ -7040,7 +7052,7 @@
 },
 {
 "star_count": 42,
-"project": "github.com/WebDecoy/FCaptcha"
+"project": "github.com/codingconcepts/dg"
 },
 {
 "star_count": 42,
@@ -7048,7 +7060,7 @@
 },
 {
 "star_count": 42,
-"project": "github.com/codingconcepts/dg"
+"project": "github.com/WebDecoy/FCaptcha"
 },
 {
 "star_count": 41,
@@ -7080,7 +7092,7 @@
 },
 {
 "star_count": 40,
-"project": "github.com/mainak55512/stto"
+"project": "github.com/s0rg/fantasyname"
 },
 {
 "star_count": 40,
@@ -7088,7 +7100,7 @@
 },
 {
 "star_count": 40,
-"project": "github.com/s0rg/fantasyname"
+"project": "github.com/mainak55512/stto"
 },
 {
 "star_count": 39,
@@ -7104,15 +7116,15 @@
 },
 {
 "star_count": 39,
+"project": "github.com/bhope/hedge"
+},
+{
+"star_count": 39,
 "project": "github.com/elliotwutingfeng/go-fasttld"
 },
 {
 "star_count": 39,
 "project": "github.com/jvcoutinho/lit"
-},
-{
-"star_count": 39,
-"project": "github.com/bhope/hedge"
 },
 {
 "star_count": 38,
@@ -7128,11 +7140,11 @@
 },
 {
 "star_count": 38,
-"project": "github.com/boot-go/boot"
+"project": "github.com/xaionaro-go/secureio"
 },
 {
 "star_count": 38,
-"project": "github.com/xaionaro-go/secureio"
+"project": "github.com/boot-go/boot"
 },
 {
 "star_count": 37,
@@ -7156,15 +7168,11 @@
 },
 {
 "star_count": 37,
+"project": "github.com/rekby/fixenv"
+},
+{
+"star_count": 37,
 "project": "github.com/jakehl/goid"
-},
-{
-"star_count": 37,
-"project": "github.com/kazhuravlev/just"
-},
-{
-"star_count": 37,
-"project": "github.com/leaanthony/debme"
 },
 {
 "star_count": 37,
@@ -7172,7 +7180,11 @@
 },
 {
 "star_count": 37,
-"project": "github.com/rekby/fixenv"
+"project": "github.com/leaanthony/debme"
+},
+{
+"star_count": 37,
+"project": "github.com/kazhuravlev/just"
 },
 {
 "star_count": 36,
@@ -7192,6 +7204,10 @@
 },
 {
 "star_count": 36,
+"project": "github.com/lynxbase/lynxdb"
+},
+{
+"star_count": 36,
 "project": "github.com/sdqri/effdsl/v2"
 },
 {
@@ -7200,7 +7216,7 @@
 },
 {
 "star_count": 36,
-"project": "github.com/khezen/evoli"
+"project": "github.com/zegl/goriak/v3"
 },
 {
 "star_count": 36,
@@ -7208,7 +7224,7 @@
 },
 {
 "star_count": 36,
-"project": "github.com/zegl/goriak/v3"
+"project": "github.com/khezen/evoli"
 },
 {
 "star_count": 35,
@@ -7228,15 +7244,11 @@
 },
 {
 "star_count": 35,
-"project": "github.com/lynxbase/lynxdb"
-},
-{
-"star_count": 35,
 "project": "github.com/nikolaydubina/fpdecimal"
 },
 {
 "star_count": 35,
-"project": "github.com/blinklabs-io/nview"
+"project": "github.com/rulego/streamsql"
 },
 {
 "star_count": 35,
@@ -7244,7 +7256,7 @@
 },
 {
 "star_count": 35,
-"project": "github.com/rulego/streamsql"
+"project": "github.com/blinklabs-io/nview"
 },
 {
 "star_count": 34,
@@ -7268,7 +7280,7 @@
 },
 {
 "star_count": 34,
-"project": "github.com/ddelizia/channelify"
+"project": "github.com/timdp/lwc"
 },
 {
 "star_count": 34,
@@ -7276,7 +7288,7 @@
 },
 {
 "star_count": 34,
-"project": "github.com/timdp/lwc"
+"project": "github.com/ddelizia/channelify"
 },
 {
 "star_count": 33,
@@ -7320,10 +7332,6 @@
 },
 {
 "star_count": 32,
-"project": "github.com/gogpu/wgpu"
-},
-{
-"star_count": 32,
 "project": "github.com/rhosocial/go-dag"
 },
 {
@@ -7332,11 +7340,19 @@
 },
 {
 "star_count": 32,
+"project": "github.com/gogpu/wgpu"
+},
+{
+"star_count": 32,
 "project": "github.com/kkyr/go-recipe"
 },
 {
 "star_count": 32,
 "project": "github.com/sinhashubham95/go-actuator"
+},
+{
+"star_count": 32,
+"project": "github.com/OpenPrinting/goipp"
 },
 {
 "star_count": 32,
@@ -7380,7 +7396,7 @@
 },
 {
 "star_count": 31,
-"project": "github.com/soypat/rebed"
+"project": "atomys.codes/webhooked"
 },
 {
 "star_count": 31,
@@ -7388,7 +7404,7 @@
 },
 {
 "star_count": 31,
-"project": "atomys.codes/webhooked"
+"project": "github.com/soypat/rebed"
 },
 {
 "star_count": 30,
@@ -7416,7 +7432,7 @@
 },
 {
 "star_count": 30,
-"project": "github.com/posener/ctxutil"
+"project": "github.com/epiclabs-io/elastic"
 },
 {
 "star_count": 30,
@@ -7424,15 +7440,7 @@
 },
 {
 "star_count": 30,
-"project": "github.com/epiclabs-io/elastic"
-},
-{
-"star_count": 29,
-"project": "github.com/prashantgupta24/activity-tracker"
-},
-{
-"star_count": 29,
-"project": "github.com/optimus-hft/go-ipmux"
+"project": "github.com/posener/ctxutil"
 },
 {
 "star_count": 29,
@@ -7444,7 +7452,15 @@
 },
 {
 "star_count": 29,
+"project": "github.com/optimus-hft/go-ipmux"
+},
+{
+"star_count": 29,
 "project": "github.com/rezmoss/axios4go"
+},
+{
+"star_count": 29,
+"project": "github.com/prashantgupta24/activity-tracker"
 },
 {
 "star_count": 29,
@@ -7480,15 +7496,23 @@
 },
 {
 "star_count": 29,
-"project": "github.com/AsaiYusuke/jsonpath/v2"
-},
-{
-"star_count": 29,
 "project": "github.com/componego/componego"
 },
 {
 "star_count": 29,
+"project": "github.com/AsaiYusuke/jsonpath/v2"
+},
+{
+"star_count": 29,
 "project": "github.com/doors-dev/doors"
+},
+{
+"star_count": 28,
+"project": "github.com/pieterclaerhout/go-finance"
+},
+{
+"star_count": 28,
+"project": "github.com/hrtsegv/gitcs"
 },
 {
 "star_count": 28,
@@ -7515,14 +7539,6 @@
 "project": "github.com/icelain/jokeapi"
 },
 {
-"star_count": 28,
-"project": "github.com/pieterclaerhout/go-finance"
-},
-{
-"star_count": 28,
-"project": "github.com/hrtsegv/gitcs"
-},
-{
 "star_count": 27,
 "project": "github.com/vadiminshakov/committer/v2"
 },
@@ -7540,7 +7556,7 @@
 },
 {
 "star_count": 27,
-"project": "github.com/unix4fun/naclpipe"
+"project": "github.com/fulldump/goconfig"
 },
 {
 "star_count": 27,
@@ -7548,7 +7564,7 @@
 },
 {
 "star_count": 27,
-"project": "github.com/fulldump/goconfig"
+"project": "github.com/unix4fun/naclpipe"
 },
 {
 "star_count": 27,
@@ -7568,19 +7584,15 @@
 },
 {
 "star_count": 27,
-"project": "github.com/opnlabs/dot"
-},
-{
-"star_count": 27,
-"project": "github.com/born-ml/born"
-},
-{
-"star_count": 27,
 "project": "github.com/commander-cli/cmd"
 },
 {
 "star_count": 27,
 "project": "github.com/staskobzar/goami2"
+},
+{
+"star_count": 27,
+"project": "github.com/born-ml/born"
 },
 {
 "star_count": 26,
@@ -7616,15 +7628,7 @@
 },
 {
 "star_count": 26,
-"project": "github.com/andskur/argon2-hashing"
-},
-{
-"star_count": 26,
-"project": "github.com/detectlanguage/detectlanguage-go"
-},
-{
-"star_count": 26,
-"project": "github.com/vshulcz/deja-vu"
+"project": "github.com/boxesandglue/bagme"
 },
 {
 "star_count": 26,
@@ -7632,7 +7636,15 @@
 },
 {
 "star_count": 26,
-"project": "github.com/boxesandglue/bagme"
+"project": "github.com/vshulcz/deja-vu"
+},
+{
+"star_count": 26,
+"project": "github.com/andskur/argon2-hashing"
+},
+{
+"star_count": 26,
+"project": "github.com/detectlanguage/detectlanguage-go"
 },
 {
 "star_count": 25,
@@ -7704,7 +7716,7 @@
 },
 {
 "star_count": 24,
-"project": "github.com/heartwilltell/log"
+"project": "github.com/recolabs/gnata"
 },
 {
 "star_count": 24,
@@ -7712,7 +7724,7 @@
 },
 {
 "star_count": 24,
-"project": "github.com/recolabs/gnata"
+"project": "github.com/heartwilltell/log"
 },
 {
 "star_count": 23,
@@ -7760,10 +7772,6 @@
 },
 {
 "star_count": 22,
-"project": "github.com/bobg/modver/v2"
-},
-{
-"star_count": 22,
 "project": "github.com/wk30/xj2go"
 },
 {
@@ -7772,11 +7780,15 @@
 },
 {
 "star_count": 22,
-"project": "github.com/lancekrogers/claude-code-go"
+"project": "github.com/bobg/modver/v2"
 },
 {
 "star_count": 22,
 "project": "github.com/mvmaasakkers/go-problemdetails"
+},
+{
+"star_count": 22,
+"project": "github.com/lancekrogers/claude-code-go"
 },
 {
 "star_count": 22,
@@ -7800,10 +7812,6 @@
 },
 {
 "star_count": 22,
-"project": "github.com/fogfish/dynamo/v4"
-},
-{
-"star_count": 22,
 "project": "github.com/alvii147/gloop"
 },
 {
@@ -7812,11 +7820,11 @@
 },
 {
 "star_count": 22,
-"project": "github.com/samber/slog-slack/v2"
+"project": "github.com/fogfish/dynamo/v4"
 },
 {
 "star_count": 22,
-"project": "github.com/firasdarwish/ore"
+"project": "github.com/samber/slog-slack/v2"
 },
 {
 "star_count": 22,
@@ -7825,6 +7833,10 @@
 {
 "star_count": 22,
 "project": "github.com/mirecl/catboost-cgo"
+},
+{
+"star_count": 22,
+"project": "github.com/firasdarwish/ore"
 },
 {
 "star_count": 21,
@@ -7876,11 +7888,11 @@
 },
 {
 "star_count": 21,
-"project": "github.com/abusomani/go-palette"
+"project": "github.com/motrboat/hotcoal"
 },
 {
 "star_count": 21,
-"project": "github.com/motrboat/hotcoal"
+"project": "github.com/abusomani/go-palette"
 },
 {
 "star_count": 20,
@@ -7912,11 +7924,11 @@
 },
 {
 "star_count": 20,
-"project": "github.com/circa10a/go-aws-news"
+"project": "github.com/samber/slog-datadog/v2"
 },
 {
 "star_count": 20,
-"project": "github.com/samber/slog-datadog/v2"
+"project": "github.com/circa10a/go-aws-news"
 },
 {
 "star_count": 20,
@@ -7944,19 +7956,11 @@
 },
 {
 "star_count": 20,
-"project": "github.com/melvinodsa/go-iam"
-},
-{
-"star_count": 20,
-"project": "github.com/leberKleber/go-mpris"
-},
-{
-"star_count": 20,
 "project": "github.com/clok/kemba"
 },
 {
 "star_count": 20,
-"project": "github.com/Kairum-Labs/should"
+"project": "github.com/donatj/mpo"
 },
 {
 "star_count": 20,
@@ -7964,15 +7968,23 @@
 },
 {
 "star_count": 20,
-"project": "github.com/donatj/mpo"
+"project": "github.com/leberKleber/go-mpris"
 },
 {
-"star_count": 19,
-"project": "github.com/shomali11/xredis"
+"star_count": 20,
+"project": "github.com/melvinodsa/go-iam"
+},
+{
+"star_count": 20,
+"project": "github.com/Kairum-Labs/should"
 },
 {
 "star_count": 19,
 "project": "github.com/krayzpipes/cronticker"
+},
+{
+"star_count": 19,
+"project": "github.com/shomali11/xredis"
 },
 {
 "star_count": 19,
@@ -8016,10 +8028,6 @@
 },
 {
 "star_count": 19,
-"project": "github.com/FrancoLiberali/cql"
-},
-{
-"star_count": 19,
 "project": "github.com/codeship/codeship-go"
 },
 {
@@ -8031,20 +8039,8 @@
 "project": "github.com/muir/nchi"
 },
 {
-"star_count": 18,
-"project": "github.com/otetz/pig"
-},
-{
-"star_count": 18,
-"project": "github.com/fulldump/biff"
-},
-{
-"star_count": 18,
-"project": "github.com/cocoonspace/dynjson"
-},
-{
-"star_count": 18,
-"project": "github.com/sortie-ai/sortie"
+"star_count": 19,
+"project": "github.com/FrancoLiberali/cql"
 },
 {
 "star_count": 18,
@@ -8057,6 +8053,14 @@
 {
 "star_count": 18,
 "project": "github.com/faabiosr/echo-middleware"
+},
+{
+"star_count": 18,
+"project": "github.com/cocoonspace/dynjson"
+},
+{
+"star_count": 18,
+"project": "github.com/sortie-ai/sortie"
 },
 {
 "star_count": 18,
@@ -8079,6 +8083,14 @@
 "project": "github.com/SonicRoshan/scope"
 },
 {
+"star_count": 18,
+"project": "github.com/otetz/pig"
+},
+{
+"star_count": 18,
+"project": "github.com/fulldump/biff"
+},
+{
 "star_count": 17,
 "project": "github.com/deatil/go-array"
 },
@@ -8096,6 +8108,10 @@
 },
 {
 "star_count": 17,
+"project": "github.com/gogpu/naga"
+},
+{
+"star_count": 17,
 "project": "github.com/gmrtd/gmrtd"
 },
 {
@@ -8104,11 +8120,11 @@
 },
 {
 "star_count": 17,
-"project": "github.com/LimeChain/gosemble"
+"project": "github.com/shafreeck/retry"
 },
 {
 "star_count": 17,
-"project": "github.com/shafreeck/retry"
+"project": "github.com/LimeChain/gosemble"
 },
 {
 "star_count": 17,
@@ -8116,11 +8132,11 @@
 },
 {
 "star_count": 16,
-"project": "github.com/mikekonan/go-countries"
+"project": "github.com/chrispassas/nfdump"
 },
 {
 "star_count": 16,
-"project": "github.com/chrispassas/nfdump"
+"project": "github.com/mikekonan/go-countries"
 },
 {
 "star_count": 16,
@@ -8129,10 +8145,6 @@
 {
 "star_count": 16,
 "project": "github.com/schigh/str"
-},
-{
-"star_count": 16,
-"project": "github.com/gogpu/naga"
 },
 {
 "star_count": 16,
@@ -8148,11 +8160,7 @@
 },
 {
 "star_count": 16,
-"project": "github.com/ThomasObenaus/go-conf"
-},
-{
-"star_count": 16,
-"project": "github.com/DMcP89/tinycare-tui"
+"project": "github.com/ddymko/go-jsonerror"
 },
 {
 "star_count": 16,
@@ -8160,19 +8168,23 @@
 },
 {
 "star_count": 16,
+"project": "github.com/DMcP89/tinycare-tui"
+},
+{
+"star_count": 16,
 "project": "github.com/aalpar/deheap"
 },
 {
 "star_count": 16,
-"project": "github.com/ddymko/go-jsonerror"
-},
-{
-"star_count": 15,
-"project": "github.com/sinhashubham95/moxy"
+"project": "github.com/ThomasObenaus/go-conf"
 },
 {
 "star_count": 15,
 "project": "github.com/dinopuguh/gosentiwordnet/v2"
+},
+{
+"star_count": 15,
+"project": "github.com/sinhashubham95/moxy"
 },
 {
 "star_count": 15,
@@ -8192,15 +8204,15 @@
 },
 {
 "star_count": 15,
+"project": "github.com/esurdam/go-sophos"
+},
+{
+"star_count": 15,
 "project": "github.com/naughtygopher/nibbler"
 },
 {
 "star_count": 15,
 "project": "github.com/Wing924/hostutils"
-},
-{
-"star_count": 15,
-"project": "github.com/jackc/pgx/v5"
 },
 {
 "star_count": 15,
@@ -8212,7 +8224,7 @@
 },
 {
 "star_count": 15,
-"project": "github.com/esurdam/go-sophos"
+"project": "github.com/jackc/pgx/v5"
 },
 {
 "star_count": 14,
@@ -8228,11 +8240,11 @@
 },
 {
 "star_count": 14,
-"project": "github.com/cyucelen/walker"
+"project": "github.com/sinhashubham95/bleep"
 },
 {
 "star_count": 14,
-"project": "github.com/sinhashubham95/bleep"
+"project": "github.com/cyucelen/walker"
 },
 {
 "star_count": 14,
@@ -8252,11 +8264,11 @@
 },
 {
 "star_count": 14,
-"project": "github.com/knuspii/crunchycleaner/v2"
+"project": "github.com/alesr/templator"
 },
 {
 "star_count": 14,
-"project": "github.com/alesr/templator"
+"project": "github.com/knuspii/crunchycleaner/v2"
 },
 {
 "star_count": 14,
@@ -8280,7 +8292,7 @@
 },
 {
 "star_count": 14,
-"project": "github.com/zenthangplus/go-workerpool"
+"project": "github.com/prashantgupta24/go-clip"
 },
 {
 "star_count": 14,
@@ -8288,55 +8300,15 @@
 },
 {
 "star_count": 14,
-"project": "github.com/prashantgupta24/go-clip"
-},
-{
-"star_count": 13,
-"project": "github.com/netresearch/go-cron"
-},
-{
-"star_count": 13,
-"project": "github.com/bobg/subcmd/v2"
-},
-{
-"star_count": 13,
-"project": "github.com/CalebQ42/bbConvert"
-},
-{
-"star_count": 13,
-"project": "github.com/keilerkonzept/topk"
-},
-{
-"star_count": 13,
-"project": "github.com/carapace-sh/carapace-spec"
-},
-{
-"star_count": 13,
-"project": "github.com/kjkrol/goke/v3"
-},
-{
-"star_count": 13,
-"project": "github.com/donseba/go-importmap"
-},
-{
-"star_count": 13,
-"project": "github.com/khezen/rootfinding"
-},
-{
-"star_count": 13,
-"project": "github.com/mborders/artifex"
-},
-{
-"star_count": 13,
-"project": "github.com/lucmq/go-shelve"
-},
-{
-"star_count": 13,
-"project": "github.com/duanckham/hands"
+"project": "github.com/zenthangplus/go-workerpool"
 },
 {
 "star_count": 13,
 "project": "github.com/mingard/sitemap-format"
+},
+{
+"star_count": 13,
+"project": "github.com/duanckham/hands"
 },
 {
 "star_count": 13,
@@ -8380,7 +8352,47 @@
 },
 {
 "star_count": 13,
+"project": "github.com/kjkrol/goke/v3"
+},
+{
+"star_count": 13,
+"project": "github.com/khezen/rootfinding"
+},
+{
+"star_count": 13,
+"project": "github.com/donseba/go-importmap"
+},
+{
+"star_count": 13,
 "project": "github.com/rajnandan1/go-tripper"
+},
+{
+"star_count": 13,
+"project": "github.com/carapace-sh/carapace-spec"
+},
+{
+"star_count": 13,
+"project": "github.com/mborders/artifex"
+},
+{
+"star_count": 13,
+"project": "github.com/lucmq/go-shelve"
+},
+{
+"star_count": 13,
+"project": "github.com/CalebQ42/bbConvert"
+},
+{
+"star_count": 13,
+"project": "github.com/keilerkonzept/topk"
+},
+{
+"star_count": 13,
+"project": "github.com/bobg/subcmd/v2"
+},
+{
+"star_count": 13,
+"project": "github.com/netresearch/go-cron"
 },
 {
 "star_count": 12,
@@ -8392,15 +8404,19 @@
 },
 {
 "star_count": 12,
-"project": "atomys.codes/webhooked"
-},
-{
-"star_count": 12,
 "project": "github.com/yashx/shak"
 },
 {
 "star_count": 12,
+"project": "atomys.codes/webhooked"
+},
+{
+"star_count": 12,
 "project": "github.com/nilpoona/leakhound"
+},
+{
+"star_count": 12,
+"project": "github.com/xuri/excelize/v2"
 },
 {
 "star_count": 12,
@@ -8412,11 +8428,15 @@
 },
 {
 "star_count": 12,
-"project": "github.com/xuri/excelize/v2"
+"project": "github.com/mbndr/logo"
 },
 {
 "star_count": 12,
-"project": "github.com/mbndr/logo"
+"project": "github.com/yuseferi/gocache/v2"
+},
+{
+"star_count": 12,
+"project": "github.com/oracle/coherence-go-client/v2"
 },
 {
 "star_count": 12,
@@ -8429,14 +8449,6 @@
 {
 "star_count": 12,
 "project": "github.com/lucassscaravelli/ej"
-},
-{
-"star_count": 12,
-"project": "github.com/yuseferi/gocache/v2"
-},
-{
-"star_count": 12,
-"project": "github.com/oracle/coherence-go-client/v2"
 },
 {
 "star_count": 12,
@@ -8460,18 +8472,6 @@
 },
 {
 "star_count": 12,
-"project": "github.com/pieterclaerhout/go-log"
-},
-{
-"star_count": 12,
-"project": "github.com/wneessen/go-hibp"
-},
-{
-"star_count": 12,
-"project": "github.com/a2800276/porter"
-},
-{
-"star_count": 12,
 "project": "github.com/esurdam/go-swagger-ui"
 },
 {
@@ -8481,6 +8481,18 @@
 {
 "star_count": 12,
 "project": "github.com/go-kata/kinit"
+},
+{
+"star_count": 12,
+"project": "github.com/a2800276/porter"
+},
+{
+"star_count": 12,
+"project": "github.com/pieterclaerhout/go-log"
+},
+{
+"star_count": 12,
+"project": "github.com/wneessen/go-hibp"
 },
 {
 "star_count": 11,
@@ -8493,6 +8505,10 @@
 {
 "star_count": 11,
 "project": "github.com/szyhf/go-gcache/v2"
+},
+{
+"star_count": 11,
+"project": "github.com/lucky7xz/drako"
 },
 {
 "star_count": 11,
@@ -8524,11 +8540,7 @@
 },
 {
 "star_count": 11,
-"project": "github.com/zerosnake0/goctx"
-},
-{
-"star_count": 11,
-"project": "github.com/enterpilot/gomodel"
+"project": "github.com/goradd/html5tag"
 },
 {
 "star_count": 11,
@@ -8536,47 +8548,19 @@
 },
 {
 "star_count": 11,
-"project": "github.com/go-webgpu/goffi"
-},
-{
-"star_count": 11,
-"project": "github.com/goradd/html5tag"
+"project": "github.com/enterpilot/gomodel"
 },
 {
 "star_count": 11,
 "project": "github.com/agilira/orpheus"
 },
 {
-"star_count": 10,
-"project": "github.com/schigh/health/v2"
+"star_count": 11,
+"project": "github.com/go-webgpu/goffi"
 },
 {
-"star_count": 10,
-"project": "github.com/scigolib/hdf5"
-},
-{
-"star_count": 10,
-"project": "github.com/naughtygopher/webgo/v7"
-},
-{
-"star_count": 10,
-"project": "github.com/chenquan/go-pkg"
-},
-{
-"star_count": 10,
-"project": "github.com/jorelosorio/web-mercator-projection"
-},
-{
-"star_count": 10,
-"project": "github.com/Yiling-J/piper"
-},
-{
-"star_count": 10,
-"project": "github.com/chriscross0/go-restcountries/v2"
-},
-{
-"star_count": 10,
-"project": "github.com/bmf-san/gondola"
+"star_count": 11,
+"project": "github.com/zerosnake0/goctx"
 },
 {
 "star_count": 10,
@@ -8584,27 +8568,11 @@
 },
 {
 "star_count": 10,
+"project": "github.com/bmf-san/gondola"
+},
+{
+"star_count": 10,
 "project": "github.com/clevabit/libgoffi"
-},
-{
-"star_count": 10,
-"project": "github.com/adrianosela/multikey"
-},
-{
-"star_count": 10,
-"project": "github.com/aymanhs/nanotdb"
-},
-{
-"star_count": 10,
-"project": "github.com/stanipetrosyan/go-eventbus"
-},
-{
-"star_count": 10,
-"project": "github.com/oblq/swap"
-},
-{
-"star_count": 10,
-"project": "github.com/codemodus/catena"
 },
 {
 "star_count": 10,
@@ -8624,15 +8592,63 @@
 },
 {
 "star_count": 10,
-"project": "github.com/charlievieth/strcase"
-},
-{
-"star_count": 10,
 "project": "github.com/alfiankan/crab-config-files-templating"
 },
 {
 "star_count": 10,
+"project": "github.com/charlievieth/strcase"
+},
+{
+"star_count": 10,
 "project": "github.com/nkmr-jp/zl"
+},
+{
+"star_count": 10,
+"project": "github.com/Yiling-J/piper"
+},
+{
+"star_count": 10,
+"project": "github.com/jorelosorio/web-mercator-projection"
+},
+{
+"star_count": 10,
+"project": "github.com/chriscross0/go-restcountries/v2"
+},
+{
+"star_count": 10,
+"project": "github.com/chenquan/go-pkg"
+},
+{
+"star_count": 10,
+"project": "github.com/schigh/health/v2"
+},
+{
+"star_count": 10,
+"project": "github.com/scigolib/hdf5"
+},
+{
+"star_count": 10,
+"project": "github.com/naughtygopher/webgo/v7"
+},
+{
+"star_count": 10,
+"project": "github.com/adrianosela/multikey"
+},
+{
+"star_count": 10,
+"project": "github.com/aymanhs/nanotdb"
+},
+{
+"star_count": 10,
+"project": "github.com/stanipetrosyan/go-eventbus"
+},
+{
+"star_count": 10,
+"project": "github.com/codemodus/catena"
+},
+{
+"star_count": 10,
+"project": "github.com/oblq/swap"
 },
 {
 "star_count": 9,
@@ -8644,7 +8660,7 @@
 },
 {
 "star_count": 9,
-"project": "github.com/go-the-way/validator"
+"project": "github.com/HnH/di"
 },
 {
 "star_count": 9,
@@ -8652,7 +8668,7 @@
 },
 {
 "star_count": 9,
-"project": "github.com/HnH/di"
+"project": "github.com/go-the-way/validator"
 },
 {
 "star_count": 9,
@@ -8676,7 +8692,7 @@
 },
 {
 "star_count": 9,
-"project": "github.com/bobg/mid"
+"project": "github.com/muir/nfigure"
 },
 {
 "star_count": 9,
@@ -8684,7 +8700,7 @@
 },
 {
 "star_count": 9,
-"project": "github.com/muir/nfigure"
+"project": "github.com/bobg/mid"
 },
 {
 "star_count": 9,
@@ -8700,35 +8716,15 @@
 },
 {
 "star_count": 9,
+"project": "github.com/GBerghoff/envdiff"
+},
+{
+"star_count": 9,
 "project": "github.com/vkuznet/x509proxy"
 },
 {
 "star_count": 9,
-"project": "github.com/kachit/appstore-sdk-go"
-},
-{
-"star_count": 9,
-"project": "github.com/balajz/pgxcli"
-},
-{
-"star_count": 9,
-"project": "github.com/NdoleStudio/httpsms-go"
-},
-{
-"star_count": 9,
-"project": "github.com/small-teton/mpeg-ts-analyzer/v2"
-},
-{
-"star_count": 9,
 "project": "github.com/maargenton/go-testpredicate"
-},
-{
-"star_count": 9,
-"project": "github.com/Wing924/ltsv"
-},
-{
-"star_count": 9,
-"project": "github.com/go-the-way/sg"
 },
 {
 "star_count": 9,
@@ -8739,20 +8735,32 @@
 "project": "github.com/kazu/loncha"
 },
 {
-"star_count": 8,
-"project": "github.com/gontainer/reflectpro"
+"star_count": 9,
+"project": "github.com/ichtrojan/olympian"
 },
 {
-"star_count": 8,
-"project": "github.com/echocat/slf4g"
+"star_count": 9,
+"project": "github.com/Wing924/ltsv"
 },
 {
-"star_count": 8,
-"project": "github.com/pgrwl/pgrwl"
+"star_count": 9,
+"project": "github.com/small-teton/mpeg-ts-analyzer/v2"
 },
 {
-"star_count": 8,
-"project": "github.com/gopherlibs/appindicator"
+"star_count": 9,
+"project": "github.com/NdoleStudio/httpsms-go"
+},
+{
+"star_count": 9,
+"project": "github.com/go-the-way/sg"
+},
+{
+"star_count": 9,
+"project": "github.com/kachit/appstore-sdk-go"
+},
+{
+"star_count": 9,
+"project": "github.com/balajz/pgxcli"
 },
 {
 "star_count": 8,
@@ -8768,6 +8776,10 @@
 },
 {
 "star_count": 8,
+"project": "gortc.io/stun"
+},
+{
+"star_count": 8,
 "project": "github.com/CreateLab/glinq"
 },
 {
@@ -8780,11 +8792,11 @@
 },
 {
 "star_count": 8,
-"project": "gortc.io/stun"
+"project": "github.com/avahidi/interpol"
 },
 {
 "star_count": 8,
-"project": "github.com/avahidi/interpol"
+"project": "github.com/hedzr/store"
 },
 {
 "star_count": 8,
@@ -8792,7 +8804,39 @@
 },
 {
 "star_count": 8,
-"project": "github.com/hedzr/store"
+"project": "github.com/gopherlibs/appindicator"
+},
+{
+"star_count": 8,
+"project": "github.com/echocat/slf4g"
+},
+{
+"star_count": 8,
+"project": "github.com/pgrwl/pgrwl"
+},
+{
+"star_count": 8,
+"project": "github.com/gontainer/reflectpro"
+},
+{
+"star_count": 7,
+"project": "github.com/doors-dev/gox"
+},
+{
+"star_count": 7,
+"project": "github.com/axadrn/shadcn-templ/v2"
+},
+{
+"star_count": 7,
+"project": "github.com/jgroeneveld/trial"
+},
+{
+"star_count": 7,
+"project": "github.com/apitally/apitally-go"
+},
+{
+"star_count": 7,
+"project": "github.com/PumpkinSeed/errors"
 },
 {
 "star_count": 7,
@@ -8816,6 +8860,10 @@
 },
 {
 "star_count": 7,
+"project": "github.com/olgasafonova/miro-mcp-server"
+},
+{
+"star_count": 7,
 "project": "github.com/dedalqq/omg.jsonparser"
 },
 {
@@ -8823,44 +8871,8 @@
 "project": "github.com/coregx/ahocorasick"
 },
 {
-"star_count": 7,
-"project": "github.com/olgasafonova/miro-mcp-server"
-},
-{
-"star_count": 7,
-"project": "github.com/doors-dev/gox"
-},
-{
-"star_count": 7,
-"project": "github.com/apitally/apitally-go"
-},
-{
-"star_count": 7,
-"project": "github.com/axadrn/shadcn-templ/v2"
-},
-{
-"star_count": 7,
-"project": "github.com/PumpkinSeed/errors"
-},
-{
-"star_count": 7,
-"project": "github.com/jgroeneveld/trial"
-},
-{
 "star_count": 6,
-"project": "github.com/peczenyj/xpool"
-},
-{
-"star_count": 6,
-"project": "github.com/reaganiwadha/grapher"
-},
-{
-"star_count": 6,
-"project": "github.com/perimeterx/envite"
-},
-{
-"star_count": 6,
-"project": "github.com/syntaqx/env"
+"project": "github.com/mmadfox/go-geojson2h3"
 },
 {
 "star_count": 6,
@@ -8868,7 +8880,7 @@
 },
 {
 "star_count": 6,
-"project": "github.com/mmadfox/go-geojson2h3"
+"project": "github.com/syntaqx/env"
 },
 {
 "star_count": 6,
@@ -8888,11 +8900,11 @@
 },
 {
 "star_count": 6,
-"project": "github.com/agilira/flash-flags"
+"project": "github.com/navidys/gopensky"
 },
 {
 "star_count": 6,
-"project": "github.com/navidys/gopensky"
+"project": "github.com/agilira/flash-flags"
 },
 {
 "star_count": 6,
@@ -8908,11 +8920,31 @@
 },
 {
 "star_count": 6,
-"project": "github.com/lzambarda/goflat"
+"project": "github.com/peczenyj/xpool"
 },
 {
 "star_count": 6,
 "project": "github.com/zaba505/gws"
+},
+{
+"star_count": 6,
+"project": "github.com/lzambarda/goflat"
+},
+{
+"star_count": 6,
+"project": "github.com/Authula/authula"
+},
+{
+"star_count": 6,
+"project": "github.com/bobg/basexx/v2"
+},
+{
+"star_count": 6,
+"project": "github.com/reaganiwadha/grapher"
+},
+{
+"star_count": 6,
+"project": "github.com/perimeterx/envite"
 },
 {
 "star_count": 6,
@@ -8923,12 +8955,44 @@
 "project": "github.com/andreimerlescu/entpassgen"
 },
 {
-"star_count": 6,
-"project": "github.com/bobg/basexx/v2"
+"star_count": 5,
+"project": "github.com/andy2046/tik"
 },
 {
-"star_count": 6,
-"project": "github.com/Authula/authula"
+"star_count": 5,
+"project": "github.com/leodido/structcli"
+},
+{
+"star_count": 5,
+"project": "github.com/arikama/go-mysql-test-container"
+},
+{
+"star_count": 5,
+"project": "github.com/jacobbrewer1/patcher"
+},
+{
+"star_count": 5,
+"project": "github.com/structy/log"
+},
+{
+"star_count": 5,
+"project": "github.com/tigusigalpa/bingx-go/v2"
+},
+{
+"star_count": 5,
+"project": "github.com/bobg/encid/v2"
+},
+{
+"star_count": 5,
+"project": "github.com/nikolaydubina/htmlyaml"
+},
+{
+"star_count": 5,
+"project": "github.com/quantumcycle/metaerr"
+},
+{
+"star_count": 5,
+"project": "github.com/bytestrix/InfraCanvas"
 },
 {
 "star_count": 5,
@@ -8948,7 +9012,11 @@
 },
 {
 "star_count": 5,
-"project": "github.com/harkaitz/go-faketime"
+"project": "github.com/PIMPfiction/govader_backend"
+},
+{
+"star_count": 5,
+"project": "github.com/bobg/htree/v2"
 },
 {
 "star_count": 5,
@@ -8960,23 +9028,11 @@
 },
 {
 "star_count": 5,
-"project": "github.com/bobg/htree/v2"
-},
-{
-"star_count": 5,
 "project": "github.com/Jagerente/gocfg"
 },
 {
 "star_count": 5,
-"project": "github.com/PIMPfiction/govader_backend"
-},
-{
-"star_count": 5,
-"project": "github.com/leodido/structcli"
-},
-{
-"star_count": 5,
-"project": "github.com/andy2046/tik"
+"project": "github.com/harkaitz/go-faketime"
 },
 {
 "star_count": 5,
@@ -8995,56 +9051,24 @@
 "project": "github.com/gogpu/systray"
 },
 {
-"star_count": 5,
-"project": "github.com/arikama/go-mysql-test-container"
-},
-{
-"star_count": 5,
-"project": "github.com/jacobbrewer1/patcher"
-},
-{
-"star_count": 5,
-"project": "github.com/structy/log"
-},
-{
-"star_count": 5,
-"project": "github.com/nikolaydubina/htmlyaml"
-},
-{
-"star_count": 5,
-"project": "github.com/tigusigalpa/bingx-go/v2"
-},
-{
-"star_count": 5,
-"project": "github.com/bobg/encid/v2"
-},
-{
-"star_count": 5,
-"project": "github.com/quantumcycle/metaerr"
+"star_count": 4,
+"project": "github.com/jonathonwebb/getopt"
 },
 {
 "star_count": 4,
-"project": "github.com/deatil/go-datebin"
+"project": "github.com/abemedia/go-don"
 },
 {
 "star_count": 4,
-"project": "github.com/qdxiao/llmjsonrepair"
+"project": "github.com/RealZimboGuy/gopherflow"
 },
 {
 "star_count": 4,
-"project": "github.com/esnet/acme-proxy"
+"project": "github.com/tech-thinker/gozen"
 },
 {
 "star_count": 4,
-"project": "github.com/tirthpatell/threads-go"
-},
-{
-"star_count": 4,
-"project": "github.com/kubeservice-stack/common"
-},
-{
-"star_count": 4,
-"project": "github.com/matveynator/netchan/v2"
+"project": "github.com/matm/go-nowpayments"
 },
 {
 "star_count": 4,
@@ -9052,7 +9076,39 @@
 },
 {
 "star_count": 4,
-"project": "github.com/ashwingopalsamy/uuidcheck"
+"project": "github.com/ozontech/testo"
+},
+{
+"star_count": 4,
+"project": "github.com/rekby/objwalker"
+},
+{
+"star_count": 4,
+"project": "github.com/makennsky/kazrl"
+},
+{
+"star_count": 4,
+"project": "github.com/fini-net/gh-observer/v4"
+},
+{
+"star_count": 4,
+"project": "github.com/shinagawa-web/gomarklint/v3"
+},
+{
+"star_count": 4,
+"project": "github.com/qdxiao/llmjsonrepair"
+},
+{
+"star_count": 4,
+"project": "github.com/deatil/go-datebin"
+},
+{
+"star_count": 4,
+"project": "github.com/esnet/acme-proxy"
+},
+{
+"star_count": 4,
+"project": "github.com/matveynator/netchan/v2"
 },
 {
 "star_count": 4,
@@ -9060,7 +9116,19 @@
 },
 {
 "star_count": 4,
+"project": "github.com/ashwingopalsamy/uuidcheck"
+},
+{
+"star_count": 4,
 "project": "github.com/blak0p/git-courer"
+},
+{
+"star_count": 4,
+"project": "github.com/kubeservice-stack/common"
+},
+{
+"star_count": 4,
+"project": "github.com/tirthpatell/threads-go"
 },
 {
 "star_count": 4,
@@ -9079,68 +9147,12 @@
 "project": "github.com/tphakala/agy-mcp/v2"
 },
 {
-"star_count": 4,
-"project": "github.com/ozontech/testo"
-},
-{
-"star_count": 4,
-"project": "github.com/rekby/objwalker"
-},
-{
-"star_count": 4,
-"project": "github.com/fini-net/gh-observer/v4"
-},
-{
-"star_count": 4,
-"project": "github.com/makennsky/kazrl"
-},
-{
-"star_count": 4,
-"project": "github.com/shinagawa-web/gomarklint/v3"
-},
-{
-"star_count": 4,
-"project": "github.com/RealZimboGuy/gopherflow"
-},
-{
-"star_count": 4,
-"project": "github.com/jonathonwebb/getopt"
-},
-{
-"star_count": 4,
-"project": "github.com/abemedia/go-don"
-},
-{
-"star_count": 4,
-"project": "github.com/matm/go-nowpayments"
-},
-{
-"star_count": 4,
-"project": "github.com/tech-thinker/gozen"
+"star_count": 3,
+"project": "github.com/jakehl/goid"
 },
 {
 "star_count": 3,
-"project": "github.com/tigusigalpa/nansen-go"
-},
-{
-"star_count": 3,
-"project": "github.com/lazynop/lazyenv"
-},
-{
-"star_count": 3,
-"project": "github.com/goioc/retro"
-},
-{
-"star_count": 3,
-"project": "github.com/Notifuse/liquidgo/v5"
-},
-{
-"star_count": 3,
-"project": "github.com/tigusigalpa/telegram-wallet-go"
-},
-{
-"star_count": 3,
-"project": "github.com/kilgaloon/leprechaun"
+"project": "github.com/saivedant169/AegisFlow"
 },
 {
 "star_count": 3,
@@ -9148,31 +9160,7 @@
 },
 {
 "star_count": 3,
-"project": "github.com/jfcg/yell"
-},
-{
-"star_count": 3,
-"project": "github.com/MordaTeam/go-config"
-},
-{
-"star_count": 3,
-"project": "github.com/qvcloud/broker"
-},
-{
-"star_count": 3,
-"project": "github.com/pii-shield/pii-shield/v3"
-},
-{
-"star_count": 3,
-"project": "github.com/slipros/roamer"
-},
-{
-"star_count": 3,
-"project": "github.com/mehrdadrad/mylg"
-},
-{
-"star_count": 3,
-"project": "github.com/datvietvac-techhub/manifestor"
+"project": "github.com/kilgaloon/leprechaun"
 },
 {
 "star_count": 3,
@@ -9180,15 +9168,15 @@
 },
 {
 "star_count": 3,
-"project": "github.com/scigolib/matlab"
+"project": "github.com/pii-shield/pii-shield/v3"
 },
 {
 "star_count": 3,
-"project": "github.com/tkrop/go-testing"
+"project": "github.com/qvcloud/broker"
 },
 {
 "star_count": 3,
-"project": "github.com/metavert-io/lightcms/v7"
+"project": "github.com/datvietvac-techhub/manifestor"
 },
 {
 "star_count": 3,
@@ -9197,14 +9185,6 @@
 {
 "star_count": 3,
 "project": "github.com/coregx/signals"
-},
-{
-"star_count": 3,
-"project": "github.com/tech-thinker/telepath"
-},
-{
-"star_count": 3,
-"project": "github.com/SharkByteSoftware/go-snk"
 },
 {
 "star_count": 3,
@@ -9228,6 +9208,18 @@
 },
 {
 "star_count": 3,
+"project": "github.com/MordaTeam/go-config"
+},
+{
+"star_count": 3,
+"project": "github.com/Notifuse/liquidgo/v5"
+},
+{
+"star_count": 3,
+"project": "github.com/tigusigalpa/telegram-wallet-go"
+},
+{
+"star_count": 3,
 "project": "github.com/pardnchiu/go-jwt"
 },
 {
@@ -9244,6 +9236,34 @@
 },
 {
 "star_count": 3,
+"project": "github.com/goioc/retro"
+},
+{
+"star_count": 3,
+"project": "github.com/tigusigalpa/nansen-go"
+},
+{
+"star_count": 3,
+"project": "github.com/lazynop/lazyenv"
+},
+{
+"star_count": 3,
+"project": "github.com/jfcg/yell"
+},
+{
+"star_count": 3,
+"project": "github.com/scigolib/matlab"
+},
+{
+"star_count": 3,
+"project": "github.com/mehrdadrad/mylg"
+},
+{
+"star_count": 3,
+"project": "github.com/slipros/roamer"
+},
+{
+"star_count": 3,
 "project": "github.com/no-src/log"
 },
 {
@@ -9256,10 +9276,6 @@
 },
 {
 "star_count": 3,
-"project": "github.com/hxkhan/evie"
-},
-{
-"star_count": 3,
 "project": "github.com/rekurt/go-propisyu"
 },
 {
@@ -9268,39 +9284,63 @@
 },
 {
 "star_count": 3,
+"project": "github.com/hxkhan/evie"
+},
+{
+"star_count": 3,
 "project": "github.com/donomii/sceneCamera"
 },
 {
 "star_count": 3,
-"project": "github.com/jakehl/goid"
+"project": "github.com/tkrop/go-testing"
 },
 {
 "star_count": 3,
-"project": "github.com/saivedant169/AegisFlow"
+"project": "github.com/tech-thinker/telepath"
+},
+{
+"star_count": 3,
+"project": "github.com/SharkByteSoftware/go-snk"
+},
+{
+"star_count": 3,
+"project": "github.com/metavert-io/lightcms/v7"
 },
 {
 "star_count": 2,
-"project": "github.com/zendev-sh/zenflow"
+"project": "github.com/aisbergg/go-bruh"
 },
 {
 "star_count": 2,
-"project": "github.com/zhongjie-cai/gomocker/v2"
+"project": "github.com/matveynator/gurl"
 },
 {
 "star_count": 2,
-"project": "github.com/abusomani/jsonhandlers"
+"project": "github.com/speedata/go-lua"
 },
 {
 "star_count": 2,
-"project": "github.com/balinomad/go-mockfs/v2"
+"project": "github.com/psyb0t/go-spamcheck"
 },
 {
 "star_count": 2,
-"project": "github.com/tphakala/go-audio-resampler"
+"project": "github.com/runwisp/runwisp"
 },
 {
 "star_count": 2,
-"project": "github.com/joakimcarlsson/bonk"
+"project": "github.com/miladabc/gonfig"
+},
+{
+"star_count": 2,
+"project": "github.com/matveynator/sitebrush/v2"
+},
+{
+"star_count": 2,
+"project": "github.com/maxbolgarin/contem"
+},
+{
+"star_count": 2,
+"project": "github.com/maxbolgarin/lang"
 },
 {
 "star_count": 2,
@@ -9308,15 +9348,27 @@
 },
 {
 "star_count": 2,
+"project": "github.com/joakimcarlsson/bonk"
+},
+{
+"star_count": 2,
+"project": "github.com/tphakala/go-audio-resampler"
+},
+{
+"star_count": 2,
+"project": "github.com/Andrea-Cavallo/adOmnia"
+},
+{
+"star_count": 2,
+"project": "github.com/zendev-sh/zenflow"
+},
+{
+"star_count": 2,
 "project": "github.com/psyb0t/gofindimpl"
 },
 {
 "star_count": 2,
-"project": "github.com/alexcfv/go-pcaplite"
-},
-{
-"star_count": 2,
-"project": "github.com/sigstore/cosign/v4"
+"project": "github.com/abusomani/jsonhandlers"
 },
 {
 "star_count": 2,
@@ -9324,11 +9376,11 @@
 },
 {
 "star_count": 2,
-"project": "github.com/txgruppi/parseargs-go"
+"project": "github.com/zhongjie-cai/gomocker/v2"
 },
 {
 "star_count": 2,
-"project": "github.com/Hossiy21/razify"
+"project": "github.com/balinomad/go-mockfs/v2"
 },
 {
 "star_count": 2,
@@ -9344,15 +9396,19 @@
 },
 {
 "star_count": 2,
-"project": "github.com/mmadfox/go-h3geo-dist"
+"project": "github.com/Hossiy21/razify"
 },
 {
 "star_count": 2,
-"project": "github.com/yuseferi/scheduler"
+"project": "github.com/alexcfv/go-pcaplite"
 },
 {
 "star_count": 2,
-"project": "github.com/amigoer/mq-studio"
+"project": "github.com/sigstore/cosign/v4"
+},
+{
+"star_count": 2,
+"project": "github.com/txgruppi/parseargs-go"
 },
 {
 "star_count": 2,
@@ -9360,7 +9416,11 @@
 },
 {
 "star_count": 2,
-"project": "github.com/amjadjibon/memsh"
+"project": "github.com/mmadfox/go-h3geo-dist"
+},
+{
+"star_count": 2,
+"project": "github.com/yuseferi/scheduler"
 },
 {
 "star_count": 2,
@@ -9392,79 +9452,47 @@
 },
 {
 "star_count": 2,
-"project": "golang.yandex/di"
-},
-{
-"star_count": 2,
 "project": "github.com/thousandflowers/skillreaper"
 },
 {
 "star_count": 2,
-"project": "github.com/miladabc/gonfig"
+"project": "github.com/amigoer/mq-studio"
 },
 {
 "star_count": 2,
-"project": "github.com/psyb0t/go-spamcheck"
+"project": "github.com/amjadjibon/memsh"
 },
 {
-"star_count": 2,
-"project": "github.com/runwisp/runwisp"
+"star_count": 1,
+"project": "github.com/go-external-config/consul"
 },
 {
-"star_count": 2,
-"project": "github.com/aisbergg/go-bruh"
-},
-{
-"star_count": 2,
+"star_count": 1,
 "project": "github.com/matveynator/sitebrush/v2"
 },
 {
-"star_count": 2,
-"project": "github.com/maxbolgarin/lang"
-},
-{
-"star_count": 2,
-"project": "github.com/maxbolgarin/contem"
-},
-{
-"star_count": 2,
-"project": "github.com/matveynator/gurl"
-},
-{
-"star_count": 2,
-"project": "github.com/speedata/go-lua"
+"star_count": 1,
+"project": "github.com/stanipetrosyan/go-eventbus"
 },
 {
 "star_count": 1,
-"project": "github.com/hrodrig/pgwd"
+"project": "github.com/kslamph/tronlib/v2"
 },
 {
 "star_count": 1,
-"project": "github.com/dinakars777/moody"
+"project": "github.com/tphakala/simd"
 },
 {
 "star_count": 1,
-"project": "github.com/vodolaz095/dqueue"
+"project": "github.com/ndabAP/entitydebs"
 },
 {
 "star_count": 1,
-"project": "github.com/Mutasem-mk4/procscope"
+"project": "github.com/kahoon/pending"
 },
 {
 "star_count": 1,
-"project": "github.com/iyashjayesh/goscaf"
-},
-{
-"star_count": 1,
-"project": "github.com/loveleshsharma/gohive"
-},
-{
-"star_count": 1,
-"project": "github.com/psyb0t/servicepack"
-},
-{
-"star_count": 1,
-"project": "github.com/georgebuilds/anneal"
+"project": "github.com/dcadolph/slop-chop"
 },
 {
 "star_count": 1,
@@ -9472,11 +9500,7 @@
 },
 {
 "star_count": 1,
-"project": "github.com/tigusigalpa/birdeye-go"
-},
-{
-"star_count": 1,
-"project": "github.com/vinod-morya/fibersse"
+"project": "github.com/stacktower-io/stacktower"
 },
 {
 "star_count": 1,
@@ -9484,7 +9508,11 @@
 },
 {
 "star_count": 1,
-"project": "github.com/coregx/relica"
+"project": "github.com/vinod-morya/fibersse"
+},
+{
+"star_count": 1,
+"project": "github.com/tigusigalpa/birdeye-go"
 },
 {
 "star_count": 1,
@@ -9496,7 +9524,7 @@
 },
 {
 "star_count": 1,
-"project": "github.com/stacktower-io/stacktower"
+"project": "github.com/coregx/relica"
 },
 {
 "star_count": 1,
@@ -9504,7 +9532,31 @@
 },
 {
 "star_count": 1,
-"project": "github.com/rbmuller/datatrax"
+"project": "github.com/psyb0t/servicepack"
+},
+{
+"star_count": 1,
+"project": "github.com/georgebuilds/anneal"
+},
+{
+"star_count": 1,
+"project": "github.com/loveleshsharma/gohive"
+},
+{
+"star_count": 1,
+"project": "github.com/vodolaz095/dqueue"
+},
+{
+"star_count": 1,
+"project": "github.com/dinakars777/moody"
+},
+{
+"star_count": 1,
+"project": "github.com/Mutasem-mk4/procscope"
+},
+{
+"star_count": 1,
+"project": "github.com/iyashjayesh/goscaf"
 },
 {
 "star_count": 1,
@@ -9524,7 +9576,7 @@
 },
 {
 "star_count": 1,
-"project": "github.com/crleonard/pingtower"
+"project": "github.com/lyonnee/hmap"
 },
 {
 "star_count": 1,
@@ -9532,7 +9584,7 @@
 },
 {
 "star_count": 1,
-"project": "github.com/lyonnee/hmap"
+"project": "github.com/hrodrig/pgwd"
 },
 {
 "star_count": 1,
@@ -9540,11 +9592,15 @@
 },
 {
 "star_count": 1,
-"project": "github.com/nicobistolfi/go-postgres-s3-backup"
+"project": "github.com/crleonard/pingtower"
 },
 {
 "star_count": 1,
-"project": "github.com/everanium/itb"
+"project": "github.com/rbmuller/datatrax"
+},
+{
+"star_count": 1,
+"project": "github.com/nicobistolfi/go-postgres-s3-backup"
 },
 {
 "star_count": 1,
@@ -9552,15 +9608,11 @@
 },
 {
 "star_count": 1,
+"project": "github.com/everanium/itb"
+},
+{
+"star_count": 1,
 "project": "github.com/go-errr/go"
-},
-{
-"star_count": 1,
-"project": "m4o.io/gslog"
-},
-{
-"star_count": 1,
-"project": "github.com/0x524a/onvif-go"
 },
 {
 "star_count": 1,
@@ -9576,11 +9628,23 @@
 },
 {
 "star_count": 1,
+"project": "github.com/nottechdm/notnet"
+},
+{
+"star_count": 1,
 "project": "smeldr.dev/core"
 },
 {
 "star_count": 1,
-"project": "github.com/nottechdm/notnet"
+"project": "github.com/0x524a/onvif-go"
+},
+{
+"star_count": 1,
+"project": "m4o.io/gslog"
+},
+{
+"star_count": 1,
+"project": "github.com/unilibs/uniwidth"
 },
 {
 "star_count": 1,
@@ -9596,19 +9660,7 @@
 },
 {
 "star_count": 1,
-"project": "github.com/unilibs/uniwidth"
-},
-{
-"star_count": 1,
 "project": "github.com/donseba/go-router"
-},
-{
-"star_count": 1,
-"project": "github.com/rekurt/gost-crypto"
-},
-{
-"star_count": 1,
-"project": "github.com/andreiavrammsd/config"
 },
 {
 "star_count": 1,
@@ -9624,7 +9676,19 @@
 },
 {
 "star_count": 1,
-"project": "github.com/maxcnunes/gaper"
+"project": "github.com/rekurt/gost-crypto"
+},
+{
+"star_count": 1,
+"project": "github.com/andreiavrammsd/config"
+},
+{
+"star_count": 1,
+"project": "github.com/dundee/gdu/v6"
+},
+{
+"star_count": 1,
+"project": "github.com/kirimatt/goncordia/v2"
 },
 {
 "star_count": 1,
@@ -9636,15 +9700,11 @@
 },
 {
 "star_count": 1,
-"project": "github.com/alnah/picoloom/v2"
+"project": "github.com/kslamph/teleflow"
 },
 {
 "star_count": 1,
-"project": "github.com/tigusigalpa/coinglass-go"
-},
-{
-"star_count": 1,
-"project": "github.com/dundee/gdu/v6"
+"project": "github.com/korableg/bus"
 },
 {
 "star_count": 1,
@@ -9656,19 +9716,19 @@
 },
 {
 "star_count": 1,
-"project": "github.com/kirimatt/goncordia/v2"
+"project": "github.com/alnah/picoloom/v2"
 },
 {
 "star_count": 1,
-"project": "github.com/sajjadrabiee/go-constant"
+"project": "github.com/tigusigalpa/coinglass-go"
 },
 {
 "star_count": 1,
-"project": "github.com/korableg/bus"
+"project": "github.com/maxcnunes/gaper"
 },
 {
 "star_count": 1,
-"project": "github.com/kslamph/teleflow"
+"project": "github.com/monaco-io/request"
 },
 {
 "star_count": 1,
@@ -9677,6 +9737,10 @@
 {
 "star_count": 1,
 "project": "github.com/sshaplygin/go-socket.io"
+},
+{
+"star_count": 1,
+"project": "github.com/sajjadrabiee/go-constant"
 },
 {
 "star_count": 1,
@@ -9689,49 +9753,13 @@
 {
 "star_count": 1,
 "project": "github.com/easyp-tech/protoc-gen-mcp"
-},
-{
-"star_count": 1,
-"project": "github.com/monaco-io/request"
-},
-{
-"star_count": 1,
-"project": "github.com/matveynator/sitebrush/v2"
-},
-{
-"star_count": 1,
-"project": "github.com/stanipetrosyan/go-eventbus"
-},
-{
-"star_count": 1,
-"project": "github.com/kslamph/tronlib/v2"
-},
-{
-"star_count": 1,
-"project": "github.com/ndabAP/entitydebs"
-},
-{
-"star_count": 1,
-"project": "github.com/tphakala/simd"
-},
-{
-"star_count": 1,
-"project": "github.com/go-external-config/consul"
-},
-{
-"star_count": 1,
-"project": "github.com/kahoon/pending"
-},
-{
-"star_count": 1,
-"project": "github.com/dcadolph/slop-chop"
 }
 ],
-"total_rows": 2428,
-"rows_before_limit_at_least": 2428,
+"total_rows": 2435,
+"rows_before_limit_at_least": 2435,
 "statistics": {
-"elapsed": 0.807001191,
-"rows_read": 47539176,
-"bytes_read": 1395535326
+"elapsed": 0.178500715,
+"rows_read": 47548218,
+"bytes_read": 1399952225
 }
 }
